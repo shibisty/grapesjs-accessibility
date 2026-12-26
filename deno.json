@@ -1,0 +1,37 @@
+{
+  "name": "@shibisty/grapesjs-accessibility",
+  "version": "0.1.0",
+  "description": "GrapesJS plugin: the All in One Accessibility® widget (Skynet Technologies) on every page of the site — settings dialog, the widget in the canvas, the script for published pages. Fork of grapesjs-all-in-one-accessibility without visitor geolocation.",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "imports": {
+    "grapesjs": "npm:grapesjs@^0.21.13"
+  },
+  "unstable": [
+    "sloppy-imports"
+  ],
+  "nodeModulesDir": "none",
+  "minimumDependencyAge": 0,
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "noImplicitOverride": false
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE"
+    ],
+    "exclude": [
+      "src/**/*.test.ts",
+      "src/**/*.spec.ts",
+      "src/augment.ts"
+    ]
+  }
+}

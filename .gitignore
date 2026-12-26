@@ -1,8 +1,4 @@
-.DS_Store
-private/
-/locale
-node_modules/
+node_modules
+dist
 *.log
-_index.html
-dist/
-stats.json
+.DS_Store
